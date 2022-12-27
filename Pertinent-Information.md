@@ -1,0 +1,3 @@
+|S.No|Electric component|Mechanical component|Mechanism identified|Link|
+|----|------------------|--------------------|--------------------|----|
+|1|DC Motor, Digital gear indicator, Arduino mega 2560, Motion sensors, soldering machine , glue gun, drilling machine|Nut and bolts, metal stick, wheels, Screw driver |The intake of the command given by the hand, which is sensed by the motion sensor, the arduino will turn on the engine and ready to work, as the shift gears the gear number will be shown in the digital gear indiacator, When the gears are from 1-5 it should rotate in forward, when the gear is 6 it should rotate backward, when the gear is neatral, it should stop rotating. Turn off the engine when the hand is removed.|https://www.youtube.com/watch?v=qvuNozTcGoI|
