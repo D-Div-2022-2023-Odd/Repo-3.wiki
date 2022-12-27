@@ -1,9 +1,8 @@
-# Problem defination
+# PROBLEM DEFINATION
 
-## Need statement
+## NEED DEFINATION
 
-__**Automata toy which can operate like an automobile gear with budget between 2500 to 3500 having size of 30cm * 20cm which weights about 1 kilogram built in rectangular and operate semi-automatically. By giving the indications like beep or light or music system it should be turned on and turned off. It should be built waterproof as well as fireproof for the safety purpose. Connected with Arduino and programmable by user, by sensing the hand moment the toy should turned on and turned off when the hand is removed. For sensing it should have the ultrasonic sensors and motion sensors. Lighting system and music system, it should have as the other features. It should be connected to the digital gear indicator for shifting the gears automatically. By input the gears manually in the digital gear indicator it should shift the gears. By shifting the gears the torque or speed of the toy should be increased or decreased..**__
-
+There is need to design an automata toy for user which operates by gear system.
 ### **Question and Answers**
 
 |sl.no|Questions|Answers|Objective|Function|Constrain|
@@ -28,3 +27,14 @@ __**Automata toy which can operate like an automobile gear with budget between 2
 |18|How you want to input the gear in the digital gear indicator?|Manually|F|
 |19|By shifting the gears should the toy increase it's torque or speed?|Yes, ofcourse||O|
 |20|How the engine should be stopped?|When the hand is removed from the sensors, it should stop the engine.||O|
+
+#### PROBLEM DEFINITION
+There is need to build automata toy for user.
+
+##### OBJECTIVES
+
+|sl.no|Objectives|
+|-----|----------|
+|1|Semi-automatic|
+|2|Portable|
+|3|
