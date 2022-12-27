@@ -1,8 +1,8 @@
 # PROBLEM DEFINATION
 
-## NEED DEFINATION
+## Need Statement
 
-There is need to design an automata toy for user which operates by gear system.
+There is need to design an automata toy for user which operates like a gear system.
 ### **Question and Answers**
 
 |sl.no|Questions|Answers|Objective|Function|Constrain|
@@ -29,7 +29,7 @@ There is need to design an automata toy for user which operates by gear system.
 |20|How the engine should be stopped?|When the hand is removed from the sensors, it should stop the engine.||O|
 
 #### PROBLEM DEFINITION
-There is need to build automata toy for user.
+There is need to build automata toy for user which operates like a gear system.
 
 ##### OBJECTIVES
 
