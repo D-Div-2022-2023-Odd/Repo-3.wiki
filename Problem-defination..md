@@ -25,8 +25,8 @@ There is need to design an automata toy for user which operates like a gear syst
 |16|What should be the command when the hand is sensed?|It should turn on the engine and start working||F|
 |17|How do you want to shift the gears?|By digital gear indicator||F|
 |18|How you want to input the gear in the digital gear indicator?|Manually||F|
-|19|By shifting the gears should the toy increase it's torque or speed?|Yes, ofcourse||O|
-|20|How the engine should be stopped?|When the hand is removed from the sensors, it should stop the engine.||O|
+|19|By shifting the gears should the toy increase it's torque or speed?|Yes, ofcourse|O||
+|20|How the engine should be stopped?|When the hand is removed from the sensors, it should stop the engine.|O||
 
 #### PROBLEM DEFINITION
 There is need to build automata toy for user which operates like a gear system.
