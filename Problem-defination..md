@@ -37,4 +37,6 @@ There is need to build automata toy for user.
 |-----|----------|
 |1|Semi-automatic|
 |2|Portable|
-|3|
+|3|Lighting system|
+|4|User freindly|
+|5|Child Safety|
